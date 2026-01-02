@@ -56,8 +56,6 @@ initialx = 200
 initialy = 200
 gameGrid = obj.create()
 solvedGameGrid = obj.solvedGrid()
-print(solvedGameGrid)
-print(gameGrid)
 createGrid(gameGrid)
 
 moves_label = tk.Label(root, text=f"Moves: {moves.get()}", font="verdana 30")
